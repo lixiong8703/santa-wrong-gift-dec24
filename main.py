@@ -5,7 +5,7 @@ handwriting causality, deadpan non-refundable close.
 """
 from pathlib import Path
 
-# R3 champion confirmed. Handwriting (cause) | socks into ox (the wrong
+# R3 champion confirmed, final. Handwriting (cause) | socks into ox (the wrong
 # gift, absurdly alive) | non-refundable (Santa's deadpan closing rule).
 LINE = (
     'In my defense, your handwriting turned "socks" into "ox," '
